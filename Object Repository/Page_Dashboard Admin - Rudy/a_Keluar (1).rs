@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Keluar (1)</name>
+   <tag></tag>
+   <elementGuidId>bbef7e57-1fb6-4787-9b62-a91ffb376833</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '?route=Auth/logout']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\?route\=Auth\/logout&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>eb69d936-1703-4804-b221-fa12d7292ccc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>?route=Auth/logout</value>
+      <webElementGuid>e76c6938-230a-480b-859b-8d3015bac0fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+         Keluar
+      </value>
+      <webElementGuid>ef9b6380-b3c0-4acc-9874-89dfff8da813</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-1c1f0e8897525db363979e74c9881578</value>
+      <webElementGuid>dac3092e-b67f-4e7a-b8f2-2cf82e5ea2b8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '?route=Auth/logout']</value>
+      <webElementGuid>1f7c6b44-9a32-4162-8c40-73fa549d9151</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '?route=Auth/logout']</value>
+      <webElementGuid>cdc6389e-ebf9-450d-aeff-590a6c834f75</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '?route=Auth/logout' and (text() = '
+         Keluar
+      ' or . = '
+         Keluar
+      ')]</value>
+      <webElementGuid>c5efee24-16da-41aa-b4a5-fce04847ae30</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Masukkan alasan</name>
+   <tag></tag>
+   <elementGuidId>3ae8884e-59ca-4234-8728-e1169b4077ad</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'rejection_reason']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;rejection_reason&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>a867fe74-0f4f-4467-8919-1c5d07f3fb89</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>rejection_reason</value>
+      <webElementGuid>526d6de1-04fc-49f4-bd9c-912c23bddabc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Masukkan alasan...</value>
+      <webElementGuid>959ad0d9-f1d8-44f9-9ded-8e5ef3df28e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>3</value>
+      <webElementGuid>a224afaa-7b24-4277-807b-34e562108c8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f5f1db080a991b244f9aa43684599560</value>
+      <webElementGuid>8912dce6-569a-47d4-9f50-fd1b6e693493</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'rejection_reason']</value>
+      <webElementGuid>b2b319eb-f6b1-4efb-9089-c2e47a5323a1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'rejection_reason']</value>
+      <webElementGuid>8c92331b-65af-45ac-b106-9f553dfbc544</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@name = 'rejection_reason' and @placeholder = 'Masukkan alasan...']</value>
+      <webElementGuid>457f53f0-6370-412a-94dd-403fc1efe332</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

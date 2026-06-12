@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Email Notifikasi_Approval_Akun</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3d70e90c-f1b6-4b74-acd4-95452720c6eb</testCaseGuid>
+</TestCaseEntity>

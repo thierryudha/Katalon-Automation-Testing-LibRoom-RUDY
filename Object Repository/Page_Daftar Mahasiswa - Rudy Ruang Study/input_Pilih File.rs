@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Pilih File</name>
+   <tag></tag>
+   <elementGuidId>8f0a2ca4-2e97-4da3-9f60-aa1beaf2c485</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#bukti_aktivasi</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'bukti_aktivasi']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'file' and @id = 'bukti_aktivasi' and @name = 'bukti_aktivasi']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>c3075699-3ebd-431a-8dae-521e92b5328f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>file</value>
+      <webElementGuid>92a05a83-40ff-4435-9272-a526ec38b2a3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>bukti_aktivasi</value>
+      <webElementGuid>c209d148-1c11-439d-8dac-2a121b306fa2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>bukti_aktivasi</value>
+      <webElementGuid>9ecc498b-be02-4a8c-876a-d5693d20366c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>accept</name>
+      <type>Main</type>
+      <value>image/*</value>
+      <webElementGuid>a731685f-81c9-4b37-9fcb-1cc54c426c26</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-000d6bac57bbf7ebb44feb23f14a7e3b</value>
+      <webElementGuid>fea394d9-e075-4da6-a721-237b7f85fe47</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'bukti_aktivasi']</value>
+      <webElementGuid>f078d3ea-ac2a-4122-b46a-a1b8260914c1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'bukti_aktivasi']</value>
+      <webElementGuid>2f4938bb-029a-416c-bcdb-51e9d4e8c264</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'file' and @id = 'bukti_aktivasi' and @name = 'bukti_aktivasi']</value>
+      <webElementGuid>2e7d7e60-8909-4f7f-a894-9d8a6332072a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Fix_Regist_Invalid_File</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>43803620-f12f-42d1-bfb2-059ac1c22efb</testCaseGuid>
+</TestCaseEntity>

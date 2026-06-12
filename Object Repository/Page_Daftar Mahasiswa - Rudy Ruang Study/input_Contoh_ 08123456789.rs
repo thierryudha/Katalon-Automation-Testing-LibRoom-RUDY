@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Contoh_ 08123456789</name>
+   <tag></tag>
+   <elementGuidId>c5f6cd91-d252-4313-acfb-c89ed364f6d8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#no_hp</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'no_hp']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'no_hp' and @type = 'tel' and @name = 'no_hp' and @placeholder = 'Contoh: 08123456789']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>fc3b2a52-415c-4546-a36a-a2ff960f0183</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>no_hp</value>
+      <webElementGuid>ff46bc8d-3a6a-47cb-b3d6-a785e33c75cb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>ff9271af-5da8-4646-bca5-5825d4a53dc5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>tel</value>
+      <webElementGuid>2b98814a-b0a8-4de8-8c62-62449b9559e0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>no_hp</value>
+      <webElementGuid>59f27a6d-1f52-43ee-88bc-576f21f9b824</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Contoh: 08123456789</value>
+      <webElementGuid>9335c24a-11f0-4b41-a18f-eba8efaf12ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-089dcd48a723a4249d5459d03ce8bdce</value>
+      <webElementGuid>37e19ca5-12d3-4d76-a664-6f5318a1b523</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'no_hp']</value>
+      <webElementGuid>75a46e05-19a6-4d5c-8da9-c92e78b89744</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'no_hp']</value>
+      <webElementGuid>d344f1ea-79e3-4220-93d2-245071bfa615</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@id = 'no_hp' and @type = 'tel' and @name = 'no_hp' and @placeholder = 'Contoh: 08123456789']</value>
+      <webElementGuid>0e0ba9b4-dfa7-47d2-ae7e-e6a132734070</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

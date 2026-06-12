@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_from_date</name>
+   <tag></tag>
+   <elementGuidId>72b5708e-a0b3-4893-af31-5e3f1eda0f1b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'from_date']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;from_date&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>649ffe69-da5b-4f98-8bf0-dbfb235ea030</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>date</value>
+      <webElementGuid>eb8b9329-f910-4219-9a7d-799bc49a61e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>from_date</value>
+      <webElementGuid>feb406e5-b2e5-4019-936f-f929dac784fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d8a2d88c8aa9b1f3eab8f0beff93d9c0</value>
+      <webElementGuid>cfe6e56b-675e-4213-9014-952c4197c172</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'from_date']</value>
+      <webElementGuid>41404f18-4880-4257-add5-0ca4872d6c40</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'from_date']</value>
+      <webElementGuid>d164d16f-b6cd-4fc5-ac2c-fdc099ac42f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'date' and @name = 'from_date']</value>
+      <webElementGuid>52cdc9fa-8c76-4e97-85a0-8d7403e68ab1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

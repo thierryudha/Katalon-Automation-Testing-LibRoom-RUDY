@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TC_Admin_Search_Invalid_Username_NIM</description>
+   <name>TC_Admin_Search_Invalid_Username_NIM</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a0a49d9d-129c-40af-b0ce-3489bebb8990</testCaseGuid>
+</TestCaseEntity>

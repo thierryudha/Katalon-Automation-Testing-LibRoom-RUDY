@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Terapkan (1)</name>
+   <tag></tag>
+   <elementGuidId>c1194199-f439-472e-a492-87e55bb80362</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' panel ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-filter ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.panel:nth-child(2) .btn-filter</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>db03476a-3b2b-42ce-970f-c2f235e7a53d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>b6dc95d8-0ff3-4eea-9eb1-ba107103122c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn-filter</value>
+      <webElementGuid>dbdcd3a9-ef46-4b45-afc1-01b420ddafe1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Terapkan</value>
+      <webElementGuid>45d24720-d07c-4090-91b9-1d88f08b9467</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-71e493257a7db0fb70772b50a9d80c05</value>
+      <webElementGuid>e2073d20-f40b-4db4-949c-09769c811bdb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' panel ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-filter ')]</value>
+      <webElementGuid>aede58ba-3177-4caf-ab48-65d6726a8c77</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' panel ') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-filter ')]</value>
+      <webElementGuid>79255821-66e7-4add-8fd9-1a06619dd340</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = 'Terapkan' or . = 'Terapkan')]</value>
+      <webElementGuid>4d50c2bc-4dc6-4c9c-9b8b-61485ad359d1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

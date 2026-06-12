@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_to_date</name>
+   <tag></tag>
+   <elementGuidId>263a6b0a-4e03-4b7d-af36-5ed08ef8f148</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'to_date']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;to_date&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>1bf437e8-d31b-4cb8-bec6-201058687f60</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>date</value>
+      <webElementGuid>34e155aa-bbb0-46e9-8c62-0a3e283962e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>to_date</value>
+      <webElementGuid>587b30d7-8bac-4213-ba4e-a5124cc9b727</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-23d0b6a19cfe6e711e9ef061dbeefcd4</value>
+      <webElementGuid>6f6556fa-92da-43ec-be45-18521c4a277c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'to_date']</value>
+      <webElementGuid>ac59bfb0-58fe-4fdd-9c1d-fb5f50fb513b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'to_date']</value>
+      <webElementGuid>c7afffd6-fde1-44be-b2f7-532b294d05ca</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'date' and @name = 'to_date']</value>
+      <webElementGuid>cdc00836-6f0d-4bc7-87e8-efe3fd01435c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

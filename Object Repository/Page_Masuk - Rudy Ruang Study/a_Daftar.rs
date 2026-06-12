@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Daftar</name>
+   <tag></tag>
+   <elementGuidId>71bb9559-787c-4600-be12-4cb44fcdcc28</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\?route\=Auth\/registerRole&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '?route=Auth/registerRole']</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@href = '?route=Auth/registerRole' and (text() = 'Daftar' or . = 'Daftar')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>e44911f3-f738-4d59-a7d7-aab24adffc12</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>?route=Auth/registerRole</value>
+      <webElementGuid>18c37764-9e96-4748-a286-71f603194a9a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn-guest</value>
+      <webElementGuid>b898947a-13c5-404e-8847-0ea40dfc161f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Daftar</value>
+      <webElementGuid>cea2b018-fa5e-4fef-99b3-3ed23b21ab4b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-daac659e24606ab997af4107f3868c86</value>
+      <webElementGuid>a503742e-93f7-498f-a159-edc1ce01032e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '?route=Auth/registerRole']</value>
+      <webElementGuid>02701091-816a-4b05-9a00-cac05ec88299</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '?route=Auth/registerRole']</value>
+      <webElementGuid>bcc1d8f1-4ef4-4114-99cf-c29c1c624e77</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '?route=Auth/registerRole' and (text() = 'Daftar' or . = 'Daftar')]</value>
+      <webElementGuid>138bed6c-c2ce-4e02-a5a3-529bb90f3e51</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Lupa Password</name>
+   <tag></tag>
+   <elementGuidId>4723eac6-17f0-491d-9aea-4898fac4425a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\?route\=Auth\/forgotPassword&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '?route=Auth/forgotPassword']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>f9d545de-87ba-4a47-89b7-2873b3d340ef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>?route=Auth/forgotPassword</value>
+      <webElementGuid>91fb3fc8-f5d3-4639-b75e-6266f6770ab5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn-guest</value>
+      <webElementGuid>cd0c1a7f-5018-4d17-8bf4-3c96f6c89916</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Lupa Password?</value>
+      <webElementGuid>56c18f0f-b714-4036-b9f8-ed6858b54979</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-2a1cf0a8399686bda5e3338f5caabbfc</value>
+      <webElementGuid>ce974695-022f-43e4-8848-6631782066dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '?route=Auth/forgotPassword']</value>
+      <webElementGuid>413096f1-7949-4049-b87b-d100b287d21b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '?route=Auth/forgotPassword']</value>
+      <webElementGuid>9b2a6a4f-c1d5-4d92-a344-94f236f483e0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '?route=Auth/forgotPassword' and (text() = 'Lupa Password?' or . = 'Lupa Password?')]</value>
+      <webElementGuid>dfb729f1-7db7-416a-a6ab-db4acfc30994</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

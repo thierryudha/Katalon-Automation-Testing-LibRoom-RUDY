@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Cari nama atau NIM_NIP akun (1)</name>
+   <tag></tag>
+   <elementGuidId>93387187-cce2-4acb-b486-025af04ea38f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'keyword']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;keyword&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>39466dea-d4b9-4269-8ee2-a4b1575bf1a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>2b8f4528-aa7b-4e40-a1f1-cbec27cb2abc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>keyword</value>
+      <webElementGuid>fb6785e6-dd32-4178-95f6-ca9b96ce8dde</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Cari nama atau NIM/NIP akun...</value>
+      <webElementGuid>7e25236b-2884-4edd-8f2b-e3d112f1d9e9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-0b8e33872f02b9380c2958f889d64298</value>
+      <webElementGuid>d47f59cc-bec8-4590-ae49-51a307d57b25</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'keyword']</value>
+      <webElementGuid>a4df4274-ef00-455f-b5bf-261af1889fef</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'keyword']</value>
+      <webElementGuid>4cf2cb4d-0341-4313-b6e8-ba64a34e2ad8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'keyword' and @placeholder = 'Cari nama atau NIM/NIP akun...']</value>
+      <webElementGuid>cf48bf30-97f6-4f11-b640-f464b901d725</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
